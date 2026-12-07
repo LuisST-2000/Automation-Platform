@@ -1,0 +1,63 @@
+{
+  "chatbot_documents": {
+    "profiles": {
+      "front_desk_inventory": {
+        "area": "front_desk",
+        "schedule": "0 8 * * *",
+        "timezone": "America/Lima",
+        "stage": "sync",
+        "sources": [
+          {
+            "id": "front_desk_documents",
+            "folder_url_env": "GRAPH_FRONT_DESK_FOLDER_URL",
+            "drive_id": "",
+            "folder_path": ""
+          }
+        ],
+        "targets": []
+      },
+      "customer_experience_inventory": {
+        "area": "customer_experience",
+        "schedule": null,
+        "timezone": "America/Lima",
+        "sources": [
+          {
+            "id": "customer_experience_documents",
+            "folder_url_env": "GRAPH_CUSTOMER_EXPERIENCE_FOLDER_URL",
+            "drive_id": "",
+            "folder_path": ""
+          }
+        ],
+        "targets": []
+      },
+      "logistics_inventory": {
+        "area": "logistics",
+        "schedule": null,
+        "timezone": "America/Lima",
+        "sources": [
+          {
+            "id": "logistics_documents",
+            "folder_url_env": "GRAPH_LOGISTICS_FOLDER_URL",
+            "drive_id": "",
+            "folder_path": ""
+          }
+        ],
+        "targets": []
+      },
+      "ayb_inventory": {
+        "area": "ayb",
+        "schedule": null,
+        "timezone": "America/Lima",
+        "sources": [
+          {
+            "id": "ayb_documents",
+            "folder_url_env": "GRAPH_AYB_FOLDER_URL",
+            "drive_id": "",
+            "folder_path": ""
+          }
+        ],
+        "targets": []
+      }
+    }
+  }
+}

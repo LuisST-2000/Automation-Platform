@@ -1,0 +1,7 @@
+{
+  "version": 1,
+  "storage": {
+    "root": "data",
+    "output": "output"
+  }
+}

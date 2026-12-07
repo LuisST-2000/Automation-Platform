@@ -1,0 +1,17 @@
+__pycache__/
+.ruff_cache/
+*.pyc
+.env
+.env.*
+!.env.example
+.venv/
+.test-deps/
+downloads/
+output/
+data/
+build/
+dist/
+.test-dist/
+.test-venv/
+*.egg-info/
+docs/

@@ -1,0 +1,2 @@
+-e .[documents]
+-e .[airflow]
